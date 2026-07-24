@@ -1,0 +1,23 @@
+{
+  "SVM": {
+    "accuracy": 0.4291,
+    "precision": 0.4179,
+    "recall": 0.4291,
+    "f1": 0.4185,
+    "report": "               precision    recall  f1-score   support\n\nBreast Cancer       0.38      0.31      0.34       156\n     Diabetes       0.30      0.24      0.27       131\n      Healthy       0.57      0.62      0.59       148\nHeart Disease       0.41      0.57      0.47       115\n\n     accuracy                           0.43       550\n    macro avg       0.41      0.43      0.42       550\n weighted avg       0.42      0.43      0.42       550\n"
+  },
+  "Logistic Regression": {
+    "accuracy": 0.6109,
+    "precision": 0.6087,
+    "recall": 0.6109,
+    "f1": 0.6088,
+    "report": "               precision    recall  f1-score   support\n\nBreast Cancer       0.51      0.44      0.47       156\n     Diabetes       0.48      0.53      0.50       131\n      Healthy       0.72      0.74      0.73       148\nHeart Disease       0.75      0.77      0.76       115\n\n     accuracy                           0.61       550\n    macro avg       0.61      0.62      0.62       550\n weighted avg       0.61      0.61      0.61       550\n"
+  },
+  "Random Forest": {
+    "accuracy": 0.7545,
+    "precision": 0.7545,
+    "recall": 0.7545,
+    "f1": 0.753,
+    "report": "               precision    recall  f1-score   support\n\nBreast Cancer       0.65      0.71      0.68       156\n     Diabetes       0.68      0.59      0.63       131\n      Healthy       0.84      0.90      0.87       148\nHeart Disease       0.88      0.83      0.85       115\n\n     accuracy                           0.75       550\n    macro avg       0.76      0.75      0.76       550\n weighted avg       0.75      0.75      0.75       550\n"
+  }
+}
